@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.container {
+  min-height: 100vh;
+  padding: 20px;
+  background: #f2f2f2;
+}
+
+.file-input {
+  margin-bottom: 20px;
+}
+
+.image-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.image-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.image-item.failed {
+  border-color: red;
+}
+
+.image-preview {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  margin-right: 15px;
+  border-radius: 5px;
+}
+
+.image-details {
+  font-size: 14px;
+}
+
+.error-text {
+  color: red;
+}
